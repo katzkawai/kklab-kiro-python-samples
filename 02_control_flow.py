@@ -1,3 +1,6 @@
+# /// script
+# requires-python = ">=3.11"
+# ///
 # 02_control_flow.py - 条件分岐とループ
 
 # if / elif / else

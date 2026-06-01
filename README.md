@@ -19,7 +19,27 @@ Python の基本文法を学ぶためのサンプルスクリプト集です。
 
 ## 実行方法
 
-Python 3.x が必要です。
+各スクリプトは [PEP 723](https://peps.python.org/pep-0723/) のインラインメタデータに準拠しています。
+
+### uv（推奨）
+
+[uv](https://docs.astral.sh/uv/) を使うと、Python のインストールなしに直接実行できます。
+
+```bash
+uv run 01_variables.py
+uv run 02_control_flow.py
+# ... 以降も同様
+```
+
+全スクリプトをまとめて実行する場合:
+
+```bash
+for f in *.py; do echo "=== $f ==="; uv run "$f"; done
+```
+
+### python
+
+Python 3.11 以上が必要です。
 
 ```bash
 python 01_variables.py

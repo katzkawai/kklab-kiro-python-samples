@@ -1,3 +1,6 @@
+# /// script
+# requires-python = ">=3.11"
+# ///
 # 09_comprehensions.py - 内包表記
 
 # リスト内包表記

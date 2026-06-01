@@ -1,3 +1,6 @@
+# /// script
+# requires-python = ">=3.11"
+# ///
 # 06_file_io.py - ファイル入出力
 
 # ファイルへの書き込み

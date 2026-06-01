@@ -1,3 +1,6 @@
+# /// script
+# requires-python = ">=3.11"
+# ///
 # 10_modules.py - モジュールと標準ライブラリ
 
 # math - 数学関数

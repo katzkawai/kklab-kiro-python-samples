@@ -1,3 +1,6 @@
+# /// script
+# requires-python = ">=3.11"
+# ///
 # 08_exceptions.py - 例外処理
 
 # 基本的な try / except

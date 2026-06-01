@@ -1,3 +1,6 @@
+# /// script
+# requires-python = ">=3.11"
+# ///
 # 05_string_ops.py - 文字列操作
 
 s = "  Hello, Python World!  "

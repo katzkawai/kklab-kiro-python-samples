@@ -1,3 +1,6 @@
+# /// script
+# requires-python = ">=3.11"
+# ///
 # 07_classes.py - クラスとオブジェクト指向
 
 class Animal:

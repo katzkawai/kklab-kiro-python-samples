@@ -1,3 +1,6 @@
+# /// script
+# requires-python = ">=3.11"
+# ///
 # 03_functions.py - 関数
 
 # 基本的な関数

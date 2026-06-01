@@ -1,3 +1,6 @@
+# /// script
+# requires-python = ">=3.11"
+# ///
 # 04_lists_dicts.py - リストと辞書
 
 # --- リスト ---

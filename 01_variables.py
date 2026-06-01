@@ -1,3 +1,6 @@
+# /// script
+# requires-python = ">=3.11"
+# ///
 # 01_variables.py - 変数とデータ型
 
 # 基本的なデータ型
